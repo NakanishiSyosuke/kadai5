@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>勤怠・課題報告アプリ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>勤怠・課題報告</h1>
+            <p id="current-date"></p>
+        </header>
+
+        <main>
+            <section class="user-info">
+                <label for="trainee-id">研修生ID</label>
+                <input type="text" id="trainee-id" placeholder="例: 001">
+                <label for="trainee-name">氏名</label>
+                <input type="text" id="trainee-name" placeholder="例: 田中太郎">
+            </section>
+
+            <section class="actions">
+                <div class="card">
+                    <h2>勤怠打刻</h2>
+                    <div class="button-group">
+                        <button id="clock-in-btn" class="btn primary">出勤</button>
+                        <button id="clock-out-btn" class="btn secondary">退勤</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>課題完了報告</h2>
+                    <label for="app-url">アプリURL</label>
+                    <input type="url" id="app-url" placeholder="https://...">
+                    <button id="report-btn" class="btn accent">報告する</button>
+                </div>
+            </section>
+        </main>
+
+        <div id="status-message" class="status-message hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
